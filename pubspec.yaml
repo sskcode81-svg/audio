@@ -1,0 +1,29 @@
+name: hayaoshi_gakuen
+description: "早押学園 - 学習範囲に限定した早押しクイズ"
+publish_to: 'none'
+
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 日本語の文字数は書記素クラスタで数える必要がある。
+  # Flutter SDK が固定しているファーストパーティのパッケージ。
+  characters: ^1.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # 問題データは全問アプリに同梱する。assets/questions/src/ は作問ソースなので
+  # ここでは指定せず、ビルド済みの assets/questions/*.json だけを同梱する。
+  assets:
+    - assets/questions/
