@@ -1,0 +1,100 @@
+{
+  "unitId": "soc-geo-japan-land",
+  "subject": "社会",
+  "grade": "中1",
+  "unitName": "地理・日本の地形と気候",
+  "battleEligible": true,
+  "questions": [
+    {
+      "id": "soc-geo-japan-land-001",
+      "text": "山地が海にしずんでできた、のこぎりの歯のように出入りの複雑な入り江が連なる海岸地形を何というでしょう?",
+      "confirmIndex": 23,
+      "charCount": 51,
+      "choices": [
+        "干潟",
+        "さんご礁",
+        "砂浜海岸",
+        "リアス海岸"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "soc-geo-japan-land-002",
+      "text": "川が山地から平地へ流れ出るところに、土砂が扇を広げたような形に積もってできる地形を何というでしょう?",
+      "confirmIndex": 21,
+      "charCount": 50,
+      "choices": [
+        "台地",
+        "三角州",
+        "扇状地",
+        "盆地"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "soc-geo-japan-land-003",
+      "text": "川が海や湖に流れこむ河口付近に、細かい土砂が積もってできる低くて平らな地形を、デルタとも呼ぶ何というでしょう?",
+      "confirmIndex": 22,
+      "charCount": 55,
+      "choices": [
+        "干拓地",
+        "三角州",
+        "扇状地",
+        "河岸段丘"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "soc-geo-japan-land-004",
+      "text": "本州の中央部にそびえる飛驒・木曽・赤石の三つの山脈をまとめて呼ぶ名前を、ヨーロッパの山にちなんで何というでしょう?",
+      "confirmIndex": 20,
+      "charCount": 57,
+      "choices": [
+        "中国山地",
+        "四国山地",
+        "日本アルプス",
+        "奥羽山脈"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "soc-geo-japan-land-005",
+      "text": "夏は南東から、冬は北西からふき、日本の降水量に大きな影響をあたえる、季節によって向きが変わる風を何というでしょう?",
+      "confirmIndex": 19,
+      "charCount": 57,
+      "choices": [
+        "偏西風",
+        "やませ",
+        "からっ風",
+        "季節風"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "soc-geo-japan-land-006",
+      "text": "夏に東北地方の太平洋側へふく冷たく湿った北東の風で、日照不足による冷害を起こすことがあるものを何というでしょう?",
+      "confirmIndex": 20,
+      "charCount": 56,
+      "choices": [
+        "フェーン現象",
+        "からっ風",
+        "やませ",
+        "季節風"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "soc-geo-japan-land-007",
+      "text": "日本列島の太平洋側を南から北へ流れる暖流で日本海流とも呼ばれる、世界有数の速さをもつ海流を何というでしょう?",
+      "confirmIndex": 21,
+      "charCount": 54,
+      "choices": [
+        "親潮",
+        "黒潮",
+        "リマン海流",
+        "対馬海流"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

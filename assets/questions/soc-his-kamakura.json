@@ -1,0 +1,100 @@
+{
+  "unitId": "soc-his-kamakura",
+  "subject": "社会",
+  "grade": "中2",
+  "unitName": "歴史・鎌倉時代",
+  "battleEligible": true,
+  "questions": [
+    {
+      "id": "soc-his-kamakura-001",
+      "text": "執権の北条泰時が武家社会の慣習をもとに定めた、御家人の裁判の基準となった日本初の武家法を何というでしょう?",
+      "confirmIndex": 22,
+      "charCount": 53,
+      "choices": [
+        "武家諸法度",
+        "御成敗式目",
+        "大宝律令",
+        "十七条の憲法"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "soc-his-kamakura-002",
+      "text": "源頼朝が国ごとに置き、軍事や警察の仕事を担当させた役職を、荘園ごとに置かれた地頭に対して何というでしょう?",
+      "confirmIndex": 20,
+      "charCount": 53,
+      "choices": [
+        "守護",
+        "国司",
+        "六波羅探題",
+        "地頭"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "soc-his-kamakura-003",
+      "text": "源氏の将軍が三代で絶えたあと、北条氏が代々受けついで幕府の政治を動かした地位のことを何というでしょう?",
+      "confirmIndex": 21,
+      "charCount": 51,
+      "choices": [
+        "関白",
+        "摂政",
+        "管領",
+        "執権"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "soc-his-kamakura-004",
+      "text": "フビライ・ハンが送った元軍が、二度にわたって九州北部にせめてきたできごとをまとめて何というでしょう?",
+      "confirmIndex": 22,
+      "charCount": 50,
+      "choices": [
+        "白村江の戦い",
+        "刀伊の入寇",
+        "元寇",
+        "応仁の乱"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "soc-his-kamakura-005",
+      "text": "法然の弟子で、悪人こそ救われるという悪人正機を説き、のちに浄土真宗と呼ばれる教えを開いた鎌倉時代の僧はだれでしょう?",
+      "confirmIndex": 23,
+      "charCount": 58,
+      "choices": [
+        "法然",
+        "親鸞",
+        "道元",
+        "日蓮"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "soc-his-kamakura-006",
+      "text": "運慶や快慶らがつくり、東大寺南大門に置かれた力強く写実的な鎌倉文化を代表する彫刻を何というでしょう?",
+      "confirmIndex": 22,
+      "charCount": 50,
+      "choices": [
+        "弥勒菩薩像",
+        "奈良の大仏",
+        "金剛力士像",
+        "阿修羅像"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "soc-his-kamakura-007",
+      "text": "後鳥羽上皇の命令で藤原定家らが編集した、鎌倉時代初めの技巧をこらした和歌をおさめた歌集を何というでしょう?",
+      "confirmIndex": 15,
+      "charCount": 53,
+      "choices": [
+        "古今和歌集",
+        "山家集",
+        "万葉集",
+        "新古今和歌集"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

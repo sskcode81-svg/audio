@@ -1,0 +1,100 @@
+{
+  "unitId": "sci-j1-plant",
+  "subject": "理科",
+  "grade": "中1",
+  "unitName": "植物のつくりと分類",
+  "battleEligible": true,
+  "questions": [
+    {
+      "id": "sci-j1-plant-001",
+      "text": "葉が平行に並ぶ平行脈をもち、根がひげ根になっている被子植物のなかまを、双子葉類に対して何類というでしょう?",
+      "confirmIndex": 20,
+      "charCount": 53,
+      "choices": [
+        "裸子植物",
+        "双子葉類",
+        "単子葉類",
+        "シダ植物"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "sci-j1-plant-002",
+      "text": "植物が光のエネルギーを使って二酸化炭素と水からデンプンをつくり出すはたらきを何というでしょう?",
+      "confirmIndex": 14,
+      "charCount": 47,
+      "choices": [
+        "蒸散",
+        "発芽",
+        "呼吸",
+        "光合成"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "sci-j1-plant-003",
+      "text": "根から吸い上げた水が、葉の気孔から水蒸気となって空気中に出ていく現象を、植物のはたらきとして何というでしょう?",
+      "confirmIndex": 21,
+      "charCount": 55,
+      "choices": [
+        "蒸散",
+        "吸水",
+        "呼吸",
+        "光合成"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "sci-j1-plant-004",
+      "text": "葉の裏側に多く見られ、二つの孔辺細胞に囲まれたすきまで、気体の出入り口となる部分を何というでしょう?",
+      "confirmIndex": 19,
+      "charCount": 50,
+      "choices": [
+        "葉緑体",
+        "気孔",
+        "師管",
+        "道管"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "sci-j1-plant-005",
+      "text": "種子をつくる植物のうち、胚珠がむき出しで子房に包まれていないマツやイチョウのなかまを何というでしょう?",
+      "confirmIndex": 20,
+      "charCount": 51,
+      "choices": [
+        "シダ植物",
+        "被子植物",
+        "裸子植物",
+        "コケ植物"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "sci-j1-plant-006",
+      "text": "シダ植物やコケ植物が、種子をつくらずになかまをふやすためにつくる、粉のような細胞を何というでしょう?",
+      "confirmIndex": 19,
+      "charCount": 50,
+      "choices": [
+        "花粉",
+        "種子",
+        "胚珠",
+        "胞子"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "sci-j1-plant-007",
+      "text": "根から吸収した水や無機養分が通る管で、茎の中心に近い側を通っているもののことを、師管に対して何というでしょう?",
+      "confirmIndex": 28,
+      "charCount": 55,
+      "choices": [
+        "気孔",
+        "維管束",
+        "道管",
+        "師管"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

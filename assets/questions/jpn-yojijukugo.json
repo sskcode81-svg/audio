@@ -1,0 +1,100 @@
+{
+  "unitId": "jpn-yojijukugo",
+  "subject": "国語",
+  "grade": "中1",
+  "unitName": "四字熟語",
+  "battleEligible": true,
+  "questions": [
+    {
+      "id": "jpn-yojijukugo-001",
+      "text": "一つのことをするだけで、二つの利益を同時に得ることのたとえを、鳥と石を使った四字熟語で何というでしょう?",
+      "confirmIndex": 21,
+      "charCount": 52,
+      "choices": [
+        "一朝一夕",
+        "二束三文",
+        "一石二鳥",
+        "五里霧中"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "jpn-yojijukugo-002",
+      "text": "どうしてよいか見当がつかず、まったく方針が立たない状態を、深い霧の中にいるようすにたとえて何というでしょう?",
+      "confirmIndex": 21,
+      "charCount": 54,
+      "choices": [
+        "一朝一夕",
+        "我田引水",
+        "大器晩成",
+        "五里霧中"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "jpn-yojijukugo-003",
+      "text": "他人のことを考えず、自分の都合のよいように話を進めることを、自分の田に水を引く行いにたとえて何というでしょう?",
+      "confirmIndex": 21,
+      "charCount": 55,
+      "choices": [
+        "自画自賛",
+        "公明正大",
+        "我田引水",
+        "独立独歩"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "jpn-yojijukugo-004",
+      "text": "すぐれた才能をもつ人ほど大成するのがおそく、年をとってから力を発揮するという意味の四字熟語は何でしょう?",
+      "confirmIndex": 21,
+      "charCount": 52,
+      "choices": [
+        "空前絶後",
+        "大器晩成",
+        "才色兼備",
+        "温故知新"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "jpn-yojijukugo-005",
+      "text": "昔のことをよく調べて、そこから新しい知識や考え方を得ることを、論語の言葉に由来する四字熟語で何というでしょう?",
+      "confirmIndex": 21,
+      "charCount": 55,
+      "choices": [
+        "電光石火",
+        "呉越同舟",
+        "温故知新",
+        "起承転結"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "jpn-yojijukugo-006",
+      "text": "仲の悪い者どうしが、同じ場所や同じ立場に居合わせることを、中国の二つの国の名を使って何というでしょう?",
+      "confirmIndex": 20,
+      "charCount": 51,
+      "choices": [
+        "四面楚歌",
+        "唯我独尊",
+        "意気投合",
+        "呉越同舟"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "jpn-yojijukugo-007",
+      "text": "ごくわずかな時間、または短い期間のことを、ひと朝とひと晩という言葉を組み合わせて何というでしょう?",
+      "confirmIndex": 20,
+      "charCount": 49,
+      "choices": [
+        "千載一遇",
+        "朝三暮四",
+        "一朝一夕",
+        "日進月歩"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

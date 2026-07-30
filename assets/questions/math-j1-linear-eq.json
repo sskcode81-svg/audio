@@ -1,0 +1,87 @@
+{
+  "unitId": "math-j1-linear-eq",
+  "subject": "数学",
+  "grade": "中1",
+  "unitName": "一次方程式",
+  "battleEligible": false,
+  "questions": [
+    {
+      "id": "math-j1-linear-eq-001",
+      "text": "方程式で、ある項の符号を変えて等号の反対側へ移すことを、等式の性質にもとづく操作として何というでしょう?",
+      "confirmIndex": 22,
+      "charCount": 52,
+      "choices": [
+        "移項",
+        "因数分解",
+        "通分",
+        "代入"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "math-j1-linear-eq-002",
+      "text": "方程式の文字にあてはめたとき、その式を成り立たせる値のことを、方程式について答えとして求めるものを何というでしょう?",
+      "confirmIndex": 25,
+      "charCount": 58,
+      "choices": [
+        "係数",
+        "次数",
+        "項",
+        "解"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "math-j1-linear-eq-003",
+      "text": "文字をふくむ項において、文字にかけられている数のことを、その項の次数と区別して呼ぶ言葉で何というでしょう?",
+      "confirmIndex": 24,
+      "charCount": 53,
+      "choices": [
+        "係数",
+        "定数項",
+        "解",
+        "次数"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "math-j1-linear-eq-004",
+      "text": "等式の両辺に同じ数をたしたりひいたりしても等号が成り立ったままであるという決まりを何というでしょう?",
+      "confirmIndex": 21,
+      "charCount": 50,
+      "choices": [
+        "分配法則",
+        "等式の性質",
+        "結合法則",
+        "交換法則"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "math-j1-linear-eq-005",
+      "text": "二つの比が等しいことを等号で結んだ式で、外側どうしの積と内側どうしの積が等しくなるものを何というでしょう?",
+      "confirmIndex": 22,
+      "charCount": 53,
+      "choices": [
+        "比例式",
+        "恒等式",
+        "不等式",
+        "連立方程式"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "math-j1-linear-eq-006",
+      "text": "移項して整理したとき、文字の次数が一になる方程式のことを、二次方程式と区別して何というでしょう?",
+      "confirmIndex": 21,
+      "charCount": 48,
+      "choices": [
+        "二次方程式",
+        "恒等式",
+        "連立方程式",
+        "一次方程式"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}

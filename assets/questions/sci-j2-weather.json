@@ -1,0 +1,100 @@
+{
+  "unitId": "sci-j2-weather",
+  "subject": "理科",
+  "grade": "中2",
+  "unitName": "天気とその変化",
+  "battleEligible": true,
+  "questions": [
+    {
+      "id": "sci-j2-weather-001",
+      "text": "冷たい空気があたたかい空気の下にもぐりこみ激しい上昇気流を生んで、短時間に強い雨を降らせる前線を何というでしょう?",
+      "confirmIndex": 21,
+      "charCount": 57,
+      "choices": [
+        "寒冷前線",
+        "温暖前線",
+        "停滞前線",
+        "閉塞前線"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "sci-j2-weather-002",
+      "text": "空気中の水蒸気が冷やされて水滴に変わり始めるときの温度のことを、湿度の計算にも使う語で何というでしょう?",
+      "confirmIndex": 19,
+      "charCount": 52,
+      "choices": [
+        "融点",
+        "沸点",
+        "飽和水蒸気量",
+        "露点"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "sci-j2-weather-003",
+      "text": "まわりより気圧が高く、中心から時計回りに風がふき出し、下降気流によって晴れやすくなる部分を何というでしょう?",
+      "confirmIndex": 10,
+      "charCount": 54,
+      "choices": [
+        "高気圧",
+        "気団",
+        "前線",
+        "低気圧"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "sci-j2-weather-004",
+      "text": "強い上昇気流によって垂直に高く発達しかみなりや突風、激しいにわか雨をもたらす雲を何というでしょう?",
+      "confirmIndex": 18,
+      "charCount": 49,
+      "choices": [
+        "乱層雲",
+        "高積雲",
+        "積乱雲",
+        "巻雲"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "sci-j2-weather-005",
+      "text": "日本の上空をいつも西から東へ向かってふき天気が西から東へ移り変わる原因となっている風を何というでしょう?",
+      "confirmIndex": 20,
+      "charCount": 52,
+      "choices": [
+        "偏西風",
+        "貿易風",
+        "季節風",
+        "海風"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "sci-j2-weather-006",
+      "text": "ある温度の空気にふくまれる水蒸気の量が、飽和水蒸気量の何パーセントにあたるかを百分率で表した値を何というでしょう?",
+      "confirmIndex": 27,
+      "charCount": 57,
+      "choices": [
+        "露点",
+        "気圧",
+        "降水量",
+        "湿度"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "sci-j2-weather-007",
+      "text": "あたたかい空気と冷たい空気の勢いがつり合いほとんど動かずに長く雨を降らせる、梅雨などに見られる前線を何というでしょう?",
+      "confirmIndex": 21,
+      "charCount": 59,
+      "choices": [
+        "停滞前線",
+        "温暖前線",
+        "閉塞前線",
+        "寒冷前線"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

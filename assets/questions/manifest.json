@@ -1,0 +1,52 @@
+{
+  "units": [
+    {
+      "unitId": "jpn-yojijukugo",
+      "subject": "国語",
+      "grade": "中1",
+      "unitName": "四字熟語",
+      "battleEligible": true,
+      "questionCount": 7
+    },
+    {
+      "unitId": "math-j1-linear-eq",
+      "subject": "数学",
+      "grade": "中1",
+      "unitName": "一次方程式",
+      "battleEligible": false,
+      "questionCount": 6
+    },
+    {
+      "unitId": "sci-j1-plant",
+      "subject": "理科",
+      "grade": "中1",
+      "unitName": "植物のつくりと分類",
+      "battleEligible": true,
+      "questionCount": 7
+    },
+    {
+      "unitId": "sci-j2-weather",
+      "subject": "理科",
+      "grade": "中2",
+      "unitName": "天気とその変化",
+      "battleEligible": true,
+      "questionCount": 7
+    },
+    {
+      "unitId": "soc-geo-japan-land",
+      "subject": "社会",
+      "grade": "中1",
+      "unitName": "地理・日本の地形と気候",
+      "battleEligible": true,
+      "questionCount": 7
+    },
+    {
+      "unitId": "soc-his-kamakura",
+      "subject": "社会",
+      "grade": "中2",
+      "unitName": "歴史・鎌倉時代",
+      "battleEligible": true,
+      "questionCount": 7
+    }
+  ]
+}
